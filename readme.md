@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="SunnyGeorgia header" width="100%"></p>
+
 # User rights library
 
 http://laratrust.readthedocs.io/en/5.0/
